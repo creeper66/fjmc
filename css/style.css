@@ -147,6 +147,7 @@ hr.rule{border:0;height:1px;background:var(--line);margin:0}
 .expo p{margin:0;font-size:14.5px;color:var(--soft)}
 .tag{display:inline-block;font-size:11px;letter-spacing:.06em;border:1px solid var(--line);padding:0 7px;color:var(--soft);margin-left:8px;vertical-align:2px}
 .tag.now{border-color:#c08c2a;color:#7d5a13;background:#fbf2dc}
+.tag.ok{border-color:#4b7d42;color:#31562f;background:#eef4ea}
 .tag.done{color:#7a817b;background:#efede4;border-color:#ddd8ca}
 
 /* ---------- 专区详情 ---------- */
