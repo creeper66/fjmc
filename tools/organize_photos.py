@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """整理 images/cos 与 images/scene：
-1) 文件名统一成 cos-01.jpg / scene-01.jpg（小写英文，可安全挂 Cloudflare）
+1) 文件名统一成 cos-01.jpg / scene-01.jpg（小写英文，避免特殊字符）
 2) 长边超过 1600px 的缩到 1600，PNG 转 JPG，压到 400KB 上下
 3) 为每张原图生成 720 宽的缩略图 xxx-sm.jpg（页面直接引用，点开看原图）
 4) 重写 js/photos.js 清单（只含原图，不含 -sm 缩略图）
