@@ -210,7 +210,9 @@ hr.rule{border:0;height:1px;background:var(--line);margin:0}
 .foot h4{font-size:12.5px;color:var(--ink);margin:0 0 12px;letter-spacing:.08em}
 .foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .foot .note{font-size:12px;line-height:1.95;color:#6a726b}
-.foot .bar{margin-top:32px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;font-size:12px;color:#6a726b;flex-wrap:wrap}
+.foot .bar{margin-top:32px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;font-size:12px;color:#6a726b;flex-wrap:wrap;align-items:center}
+.foot .bar .beian a{color:#6a726b;padding-bottom:1px;border-bottom:1px solid transparent;transition:color .15s,border-color .15s}
+.foot .bar .beian a:hover{color:var(--green-d);border-bottom-color:var(--green-d)}
 .foot .brandimg{height:26px;width:auto;margin-bottom:12px;opacity:.9}
 
 /* ---------- 灯箱 ---------- */
